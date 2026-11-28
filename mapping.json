@@ -48273,5 +48273,22 @@
     "Date": "2026-11-25T23:13:01.834867",
     "Audio": "https://youtu.be/VMQrknRrM_4",
     "Binary": "binaries/Mother 3/Strong One (Masked Man).bin"
+  },
+  {
+    "Game": "Kirby: Squeak Squad",
+    "Song": "Squeak Squad Title Screen",
+    "Composers": "Jun Ishikawa",
+    "Converters": "TheLupineOne",
+    "Category": "bgm",
+    "Tags": [
+      "Lobbies and Shops",
+      "Minigames",
+      "Happy"
+    ],
+    "Duration": 25.083308249999998,
+    "Verified": true,
+    "Date": "2026-11-28T19:33:35.022019",
+    "Audio": "https://youtu.be/BFpG3ngD3Ig",
+    "Binary": "binaries/Kirby Squeak Squad/Squeak Squad Title Screen.bin"
   }
 ]
