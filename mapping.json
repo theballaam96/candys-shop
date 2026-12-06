@@ -48322,5 +48322,22 @@
     "Date": "2026-12-06T00:58:04.200515",
     "Audio": "https://youtu.be/Cg5UwoOvpn8",
     "Binary": "binaries/Final Fantasy IV/Within the Giant.bin"
+  },
+  {
+    "Game": "Final Fantasy V",
+    "Song": "Library of Ancients",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Gloomy",
+      "Spooky"
+    ],
+    "Duration": 72.65820687499999,
+    "Verified": true,
+    "Date": "2026-12-06T01:17:20.148556",
+    "Audio": "https://youtu.be/qlI8h0AtTQ0",
+    "Binary": "binaries/Final Fantasy V/Library of Ancients.bin"
   }
 ]
