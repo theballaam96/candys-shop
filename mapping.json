@@ -48339,5 +48339,20 @@
     "Date": "2026-12-06T01:17:20.148556",
     "Audio": "https://youtu.be/qlI8h0AtTQ0",
     "Binary": "binaries/Final Fantasy V/Library of Ancients.bin"
+  },
+  {
+    "Game": "Final Fantasy IV",
+    "Song": "Battle With the Four Fiends",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Fights"
+    ],
+    "Duration": 90.50175283333331,
+    "Verified": true,
+    "Date": "2026-12-06T11:44:55.170491",
+    "Audio": "https://youtu.be/dc4ruBgbKhY",
+    "Binary": "binaries/Final Fantasy IV/Battle With the Four Fiends.bin"
   }
 ]
