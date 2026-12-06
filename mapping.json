@@ -48354,5 +48354,69 @@
     "Date": "2026-12-06T11:44:55.170491",
     "Audio": "https://youtu.be/dc4ruBgbKhY",
     "Binary": "binaries/Final Fantasy IV/Battle With the Four Fiends.bin"
+  },
+  {
+    "Game": "Final Fantasy VII",
+    "Song": "Fort Condor",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "OnlySpaghettiCode",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Gloomy"
+    ],
+    "Duration": 108.19153705208332,
+    "Verified": true,
+    "Date": "2026-12-06T15:25:59.954784",
+    "Audio": "https://youtu.be/U5ltbobLAZI",
+    "Binary": "binaries/Final Fantasy VII/Fort Condor.bin"
+  },
+  {
+    "Game": "Bravely Default",
+    "Song": "Eternity's Moment",
+    "Composers": "Revo",
+    "Converters": "OnlySpaghettiCode",
+    "Category": "bgm",
+    "Tags": [
+      "Lobbies and Shops",
+      "Interiors",
+      "Calm"
+    ],
+    "Duration": 53.333375999999994,
+    "Verified": true,
+    "Date": "2026-12-06T15:26:52.820426",
+    "Audio": "https://youtu.be/aL98c_fD3Kw",
+    "Binary": "binaries/Bravely Default/Eternitys Moment.bin"
+  },
+  {
+    "Game": "The Legend of Zelda: Twilight Princess",
+    "Song": "Ordon Ranch",
+    "Composers": "Tōru Minegishi, Asuka Hayazaki, Koji Kondo",
+    "Converters": "OnlySpaghettiCode",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Calm"
+    ],
+    "Duration": 65.73004790625001,
+    "Verified": true,
+    "Date": "2026-12-06T15:27:21.961250",
+    "Audio": "https://youtu.be/hStv_nO1msM",
+    "Binary": "binaries/The Legend of Zelda Twilight Princess/Ordon Ranch.bin"
+  },
+  {
+    "Game": "Final Fantasy VII",
+    "Song": "Main Theme",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "OnlySpaghettiCode",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors"
+    ],
+    "Duration": 365.6119415625,
+    "Verified": true,
+    "Date": "2026-12-06T15:27:52.631738",
+    "Audio": "https://youtu.be/iAgx-RhsDOo",
+    "Binary": "binaries/Final Fantasy VII/Main Theme.bin"
   }
 ]
