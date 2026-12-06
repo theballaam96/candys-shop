@@ -48290,5 +48290,22 @@
     "Date": "2026-11-28T19:33:35.022019",
     "Audio": "https://youtu.be/BFpG3ngD3Ig",
     "Binary": "binaries/Kirby Squeak Squad/Squeak Squad Title Screen.bin"
+  },
+  {
+    "Game": "Space Station Silicon Valley",
+    "Song": "Snow Joke",
+    "Composers": "Stuart Ross",
+    "Converters": "TheLupineOne",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Happy",
+      "Winter"
+    ],
+    "Duration": 57.350868575,
+    "Verified": true,
+    "Date": "2026-12-06T00:53:08.298324",
+    "Audio": "https://youtu.be/IDLwgv_HB4Y",
+    "Binary": "binaries/Space Station Silicon Valley/Snow Joke.bin"
   }
 ]
