@@ -48307,5 +48307,20 @@
     "Date": "2026-12-06T00:53:08.298324",
     "Audio": "https://youtu.be/IDLwgv_HB4Y",
     "Binary": "binaries/Space Station Silicon Valley/Snow Joke.bin"
+  },
+  {
+    "Game": "Final Fantasy IV",
+    "Song": "Within the Giant",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors"
+    ],
+    "Duration": 64.653808,
+    "Verified": true,
+    "Date": "2026-12-06T00:58:04.200515",
+    "Audio": "https://youtu.be/Cg5UwoOvpn8",
+    "Binary": "binaries/Final Fantasy IV/Within the Giant.bin"
   }
 ]
