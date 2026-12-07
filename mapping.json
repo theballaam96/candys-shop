@@ -48433,5 +48433,70 @@
     "Date": "2026-12-07T06:17:35.499269",
     "Audio": "https://github.com/theballaam96/candys-shop/raw/main/previews/Final%20Fantasy%20IV/Join%20the%20Party.mp3",
     "Binary": "binaries/Final Fantasy IV/Join the Party.bin"
+  },
+  {
+    "Game": "Mario Kart World",
+    "Song": "Great ? Block Ruins",
+    "Composers": "Atsuko Asahi, Maasa Miyoshi, Takuhiro Honda, Yutaro Takakuwa",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Happy"
+    ],
+    "Duration": 54.65583467083333,
+    "Verified": true,
+    "Date": "2026-12-07T06:36:03.754783",
+    "Audio": "https://youtu.be/z364-tncIVo",
+    "Binary": "binaries/Mario Kart World/Great  Block Ruins.bin"
+  },
+  {
+    "Game": "Kirby Mass Attack",
+    "Song": "Scalding Spring",
+    "Composers": "Shogo Sakai",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Happy"
+    ],
+    "Duration": 96.60569340416667,
+    "Verified": true,
+    "Date": "2026-12-07T06:36:32.134172",
+    "Audio": "https://youtu.be/W8uY2NjgRMg",
+    "Binary": "binaries/Kirby Mass Attack/Scalding Spring.bin"
+  },
+  {
+    "Game": "Minecraft",
+    "Song": "Wet Hands",
+    "Composers": "C418",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Calm"
+    ],
+    "Duration": 83.07374287083333,
+    "Verified": true,
+    "Date": "2026-12-07T06:37:15.613647",
+    "Audio": "https://youtu.be/ubNMg8S6Hq8",
+    "Binary": "binaries/Minecraft/Wet Hands.bin"
+  },
+  {
+    "Game": "Omori",
+    "Song": "Splintered Sweets in the Castle",
+    "Composers": "Calum Bowen",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Fights",
+      "Minigames",
+      "Happy"
+    ],
+    "Duration": 74.998001925,
+    "Verified": true,
+    "Date": "2026-12-07T06:37:55.627619",
+    "Audio": "https://youtu.be/O_yFO_VYSwQ",
+    "Binary": "binaries/Omori/Splintered Sweets in the Castle.bin"
   }
 ]
