@@ -48418,5 +48418,20 @@
     "Date": "2026-12-06T15:27:52.631738",
     "Audio": "https://youtu.be/iAgx-RhsDOo",
     "Binary": "binaries/Final Fantasy VII/Main Theme.bin"
+  },
+  {
+    "Game": "Final Fantasy IV",
+    "Song": "Join the Party!",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "doicm",
+    "Category": "events",
+    "Tags": [
+      "Happy"
+    ],
+    "Duration": 3.948044,
+    "Verified": true,
+    "Date": "2026-12-07T06:17:35.499269",
+    "Audio": "https://github.com/theballaam96/candys-shop/raw/main/previews/Final%20Fantasy%20IV/Join%20the%20Party.mp3",
+    "Binary": "binaries/Final Fantasy IV/Join the Party.bin"
   }
 ]
