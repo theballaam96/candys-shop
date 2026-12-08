@@ -48498,5 +48498,20 @@
     "Date": "2026-12-07T06:37:55.627619",
     "Audio": "https://youtu.be/O_yFO_VYSwQ",
     "Binary": "binaries/Omori/Splintered Sweets in the Castle.bin"
+  },
+  {
+    "Game": "Final Fantasy IV",
+    "Song": "The Final Battle",
+    "Composers": "Nobuo Uematsu",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Fights"
+    ],
+    "Duration": 96.255906,
+    "Verified": true,
+    "Date": "2026-12-08T15:56:50.013781",
+    "Audio": "https://youtu.be/T1tkqZERIFU",
+    "Binary": "binaries/Final Fantasy IV/The Final Battle.bin"
   }
 ]
