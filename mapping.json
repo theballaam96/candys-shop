@@ -48513,5 +48513,21 @@
     "Date": "2026-12-08T15:56:50.013781",
     "Audio": "https://youtu.be/T1tkqZERIFU",
     "Binary": "binaries/Final Fantasy IV/The Final Battle.bin"
+  },
+  {
+    "Game": "Kingdom Hearts II",
+    "Song": "The 13th Reflection",
+    "Category": "bgm",
+    "Composers": "Yoko Shimomura",
+    "Converters": "Schwartz Gandhi",
+    "Audio": "https://youtu.be/zT9CV-cWY5Y",
+    "Tags": [
+      "Fights",
+      "Gloomy"
+    ],
+    "Duration": 104.004707125,
+    "Verified": true,
+    "Date": "2026-12-08T16:13:25.417800",
+    "Binary": "binaries/Kingdom Hearts II/The 13th Reflection.bin"
   }
 ]
