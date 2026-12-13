@@ -48529,5 +48529,22 @@
     "Verified": true,
     "Date": "2026-12-08T16:13:25.417800",
     "Binary": "binaries/Kingdom Hearts II/The 13th Reflection.bin"
+  },
+  {
+    "Game": "Quiet on Set",
+    "Song": "Weird Little Ghost Theatre",
+    "Composers": "Mia Laviolette",
+    "Converters": "MiaSchemes",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Happy",
+      "Spooky"
+    ],
+    "Duration": 65.513348,
+    "Verified": true,
+    "Date": "2026-12-13T07:24:08.745100",
+    "Audio": "https://youtu.be/_dwfR36x2RQ",
+    "Binary": "binaries/Quiet on Set/Weird Little Ghost Theatre.bin"
   }
 ]
