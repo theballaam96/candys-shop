@@ -48562,5 +48562,21 @@
     "Date": "2026-12-14T09:22:10.966398",
     "Audio": "https://youtu.be/RDgQ9xaAiEg",
     "Binary": "binaries/Mega Man 5/Protoman Stage.bin"
+  },
+  {
+    "Game": "Mario Pinball Land",
+    "Song": "Snowy",
+    "Composers": "Nimrod Productions",
+    "Converters": "SirEnobMort",
+    "Category": "bgm",
+    "Audio": "https://youtu.be/C4Zrvr9R5wY",
+    "Tags": [
+      "Exteriors",
+      "Winter"
+    ],
+    "Duration": 85.97011199999999,
+    "Verified": true,
+    "Date": "2026-12-14T12:01:13.996009",
+    "Binary": "binaries/Mario Pinball Land/Snowy.bin"
   }
 ]
