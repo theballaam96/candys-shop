@@ -48546,5 +48546,21 @@
     "Date": "2026-12-13T07:24:08.745100",
     "Audio": "https://youtu.be/_dwfR36x2RQ",
     "Binary": "binaries/Quiet on Set/Weird Little Ghost Theatre.bin"
+  },
+  {
+    "Game": "Mega Man 5",
+    "Song": "Protoman Stage",
+    "Composers": "Mari Yamaguchi",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Gloomy"
+    ],
+    "Duration": 55.92230399999999,
+    "Verified": true,
+    "Date": "2026-12-14T09:22:10.966398",
+    "Audio": "https://youtu.be/RDgQ9xaAiEg",
+    "Binary": "binaries/Mega Man 5/Protoman Stage.bin"
   }
 ]
