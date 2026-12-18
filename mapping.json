@@ -48595,5 +48595,21 @@
     "Date": "2026-12-18T03:38:11.941853",
     "Audio": "https://youtu.be/6PlBkWzR7-s",
     "Binary": "binaries/Space Station Silicon Valley/Ice n Easy Does It.bin"
+  },
+  {
+    "Game": "Mega Man 3",
+    "Song": "Spark Man Stage",
+    "Composers": "Yasuaki Fujita",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Happy"
+    ],
+    "Duration": 38.4,
+    "Verified": true,
+    "Date": "2026-12-18T04:00:16.478993",
+    "Audio": "https://youtu.be/Ki8esHQjYuA",
+    "Binary": "binaries/Mega Man 3/Spark Man Stage.bin"
   }
 ]
