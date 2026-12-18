@@ -48578,5 +48578,22 @@
     "Verified": true,
     "Date": "2026-12-14T12:01:13.996009",
     "Binary": "binaries/Mario Pinball Land/Snowy.bin"
+  },
+  {
+    "Game": "Space Station Silicon Valley",
+    "Song": "Ice 'n' Easy Does It",
+    "Composers": "Stuart Ross",
+    "Converters": "TheLupineOne",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Calm",
+      "Winter"
+    ],
+    "Duration": 138.15443033333332,
+    "Verified": true,
+    "Date": "2026-12-18T03:38:11.941853",
+    "Audio": "https://youtu.be/6PlBkWzR7-s",
+    "Binary": "binaries/Space Station Silicon Valley/Ice n Easy Does It.bin"
   }
 ]
