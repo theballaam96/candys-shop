@@ -48611,5 +48611,21 @@
     "Date": "2026-12-18T04:00:16.478993",
     "Audio": "https://youtu.be/Ki8esHQjYuA",
     "Binary": "binaries/Mega Man 3/Spark Man Stage.bin"
+  },
+  {
+    "Game": "Space Station Silicon Valley",
+    "Song": "Evo's Escape",
+    "Composers": "Stuart Ross",
+    "Converters": "TheLupineOne",
+    "Category": "bgm",
+    "Tags": [
+      "Minigames",
+      "Happy"
+    ],
+    "Duration": 301.6420060416666,
+    "Verified": true,
+    "Date": "2026-12-19T01:35:12.861443",
+    "Audio": "https://youtu.be/GkHYUQUgfGk",
+    "Binary": "binaries/Space Station Silicon Valley/Evos Escape.bin"
   }
 ]
