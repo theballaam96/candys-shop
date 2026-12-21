@@ -48705,5 +48705,22 @@
     "Date": "2026-12-21T01:43:56.392233",
     "Audio": "https://youtu.be/lUWwPYr6P7A",
     "Binary": "binaries/Pokémon Mystery Dungeon Explorers of Sky/Mt Bristle.bin"
+  },
+  {
+    "Game": "Pokémon Mystery Dungeon: Explorers of Sky",
+    "Song": "Welcome to the World of Pokémon!",
+    "Composers": "Arata Iiyoshi, Keisuke Ito, Hideki Sakamoto",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Lobbies and Shops",
+      "Calm"
+    ],
+    "Duration": 97.63991980833333,
+    "Verified": true,
+    "Date": "2026-12-21T02:51:40.100916",
+    "Audio": "https://youtu.be/TEjsQdHFzvc",
+    "Binary": "binaries/Pokémon Mystery Dungeon Explorers of Sky/Welcome to the World of Pokémon.bin"
   }
 ]
