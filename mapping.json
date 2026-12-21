@@ -48627,5 +48627,83 @@
     "Date": "2026-12-19T01:35:12.861443",
     "Audio": "https://youtu.be/GkHYUQUgfGk",
     "Binary": "binaries/Space Station Silicon Valley/Evos Escape.bin"
+  },
+  {
+    "Game": "Pokémon Ranger: Shadows of Almia",
+    "Song": "Wild Pokémon Encounter",
+    "Composers": "Takuto Kitsuta, Shinobu Amayake, Kinta Sato",
+    "Converters": "DrewBoss",
+    "Category": "majoritems",
+    "Tags": [
+      "Spawning"
+    ],
+    "Duration": 3.1659695562500003,
+    "Verified": true,
+    "Date": "2026-12-21T01:42:07.879709",
+    "Audio": "https://github.com/theballaam96/candys-shop/raw/main/previews/Pok%C3%A9mon%20Ranger%20Shadows%20of%20Almia/Wild%20Pok%C3%A9mon%20Encounter.mp3",
+    "Binary": "binaries/Pokémon Ranger Shadows of Almia/Wild Pokémon Encounter.bin"
+  },
+  {
+    "Game": "Pokémon Mystery Dungeon: Explorers of Sky",
+    "Song": "Mission Success",
+    "Composers": "Arata Iiyoshi, Keisuke Ito, Hideki Sakamoto",
+    "Converters": "DrewBoss",
+    "Category": "majoritems",
+    "Tags": [
+      "Collection"
+    ],
+    "Duration": 3.5975,
+    "Verified": true,
+    "Date": "2026-12-21T01:42:09.514145",
+    "Audio": "https://github.com/theballaam96/candys-shop/raw/main/previews/Pok%C3%A9mon%20Mystery%20Dungeon%20Explorers%20of%20Sky/Mission%20Success.mp3",
+    "Binary": "binaries/Pokémon Mystery Dungeon Explorers of Sky/Mission Success.bin"
+  },
+  {
+    "Game": "Phoenix Wright: Ace Attorney - Trials and Tribulations",
+    "Song": "Elise Deauxnim ~ A Gentle Melody",
+    "Composers": "Noriyuki Iwadare",
+    "Converters": "Kilvereis",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Calm"
+    ],
+    "Duration": 76.94853454166667,
+    "Verified": true,
+    "Date": "2026-12-21T01:42:11.577676",
+    "Audio": "https://youtu.be/rO3BWsE5MHc",
+    "Binary": "binaries/Phoenix Wright Ace Attorney - Trials and Tribulations/Elise Deauxnim ~ A Gentle Melody.bin"
+  },
+  {
+    "Game": "Castlevania: Circle of the Moon",
+    "Song": "Aquarius",
+    "Composers": "Hidenori Maezawa, Jun Funahashi, Yukie Morimoto",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Spooky"
+    ],
+    "Duration": 69.995376,
+    "Verified": true,
+    "Date": "2026-12-21T01:43:08.263824",
+    "Audio": "https://youtu.be/rn3m5YHn2FQ",
+    "Binary": "binaries/Castlevania Circle of the Moon/Aquarius.bin"
+  },
+  {
+    "Game": "Pokémon Mystery Dungeon: Explorers of Sky",
+    "Song": "Mt. Bristle",
+    "Composers": "Arata Iiyoshi, Keisuke Ito, Hideki Sakamoto",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Exteriors"
+    ],
+    "Duration": 59.83424710833332,
+    "Verified": true,
+    "Date": "2026-12-21T01:43:56.392233",
+    "Audio": "https://youtu.be/lUWwPYr6P7A",
+    "Binary": "binaries/Pokémon Mystery Dungeon Explorers of Sky/Mt Bristle.bin"
   }
 ]
