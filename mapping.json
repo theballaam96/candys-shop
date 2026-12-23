@@ -48722,5 +48722,38 @@
     "Date": "2026-12-21T02:51:40.100916",
     "Audio": "https://youtu.be/TEjsQdHFzvc",
     "Binary": "binaries/Pokémon Mystery Dungeon Explorers of Sky/Welcome to the World of Pokémon.bin"
+  },
+  {
+    "Game": "Persona 5",
+    "Song": "Beneath the Mask (Instrumental)",
+    "Composers": "Shoji Meguro",
+    "Converters": "2dos",
+    "Category": "bgm",
+    "Audio": "https://www.youtube.com/watch?v=8zv3h-qcCrk",
+    "Tags": [
+      "Interiors",
+      "Exteriors",
+      "Calm"
+    ],
+    "Duration": 233.51327999999998,
+    "Verified": true,
+    "Date": "2026-12-23T15:05:51.339692",
+    "Binary": "binaries/Persona 5/Beneath the Mask (Instrumental).bin"
+  },
+  {
+    "Game": "Ghost Trick: Phantom Detective",
+    "Song": "Ray ~ A Beam of Light",
+    "Composers": "Masakazu Sugimori",
+    "Converters": "OnlySpaghettiCode",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Gloomy"
+    ],
+    "Duration": 54.84822342708334,
+    "Verified": true,
+    "Date": "2026-12-23T15:05:53.477402",
+    "Audio": "https://youtu.be/2i77d4KdYTE",
+    "Binary": "binaries/Ghost Trick Phantom Detective/Ray ~ A Beam of Light.bin"
   }
 ]
