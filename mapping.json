@@ -48771,5 +48771,21 @@
     "Date": "2026-12-24T00:56:49.743568",
     "Audio": "https://youtu.be/sjJH7N3c288",
     "Binary": "binaries/Soul Blazer/Leos Laboratory.bin"
+  },
+  {
+    "Game": "Kingdom Hearts II",
+    "Song": "Disappeared",
+    "Category": "bgm",
+    "Composers": "Yoko Shimomura",
+    "Converters": "Schwartz Gandhi",
+    "Audio": "https://youtu.be/CVDNwAGWkb0",
+    "Tags": [
+      "Fights",
+      "Gloomy"
+    ],
+    "Duration": 148.276004,
+    "Verified": true,
+    "Date": "2026-12-24T20:46:40.058877",
+    "Binary": "binaries/Kingdom Hearts II/Disappeared.bin"
   }
 ]
