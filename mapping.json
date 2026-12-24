@@ -48755,5 +48755,21 @@
     "Date": "2026-12-23T15:05:53.477402",
     "Audio": "https://youtu.be/2i77d4KdYTE",
     "Binary": "binaries/Ghost Trick Phantom Detective/Ray ~ A Beam of Light.bin"
+  },
+  {
+    "Game": "Soul Blazer",
+    "Song": "Leo's Laboratory",
+    "Composers": "Yukihike Takekawa",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Spooky"
+    ],
+    "Duration": 49.152012,
+    "Verified": true,
+    "Date": "2026-12-24T00:56:49.743568",
+    "Audio": "https://youtu.be/sjJH7N3c288",
+    "Binary": "binaries/Soul Blazer/Leos Laboratory.bin"
   }
 ]
