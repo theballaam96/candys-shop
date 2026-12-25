@@ -48787,5 +48787,55 @@
     "Verified": true,
     "Date": "2026-12-24T20:46:40.058877",
     "Binary": "binaries/Kingdom Hearts II/Disappeared.bin"
+  },
+  {
+    "Game": "Touch Detective",
+    "Song": "Planetarium - Cosmos of Fear",
+    "Composers": "Toshiko Tasaki",
+    "Converters": "Kilvereis",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Spooky"
+    ],
+    "Duration": 64.35783141666666,
+    "Verified": true,
+    "Date": "2026-12-25T04:58:04.525091",
+    "Audio": "https://youtu.be/hbVl6Sf7J4Q",
+    "Binary": "binaries/Touch Detective/Planetarium - Cosmos of Fear.bin"
+  },
+  {
+    "Game": "Bomberman 64",
+    "Song": "White Glacier",
+    "Composers": "Akifumi Tada",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Winter"
+    ],
+    "Duration": 80.34780599999999,
+    "Verified": true,
+    "Date": "2026-12-25T04:58:38.465623",
+    "Audio": "https://youtu.be/NK3iu3I9xzQ",
+    "Binary": "binaries/Bomberman 64/White Glacier.bin"
+  },
+  {
+    "Game": "Mario Hoops 3-on-3",
+    "Song": "Sherbet Land",
+    "Composers": "Masayoshi Soken",
+    "Converters": "SirEnobMort",
+    "Audio": "https://youtu.be/5RHccyFG0lg",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Happy",
+      "Winter"
+    ],
+    "Update Notes": "Happy Holidays!🎄",
+    "Duration": 92.759522625,
+    "Verified": true,
+    "Date": "2026-12-25T04:59:16.460363",
+    "Binary": "binaries/Mario Hoops 3-on-3/Sherbet Land.bin"
   }
 ]
