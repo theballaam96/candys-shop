@@ -48837,5 +48837,22 @@
     "Verified": true,
     "Date": "2026-12-25T04:59:16.460363",
     "Binary": "binaries/Mario Hoops 3-on-3/Sherbet Land.bin"
+  },
+  {
+    "Game": "Kingdom Hearts II",
+    "Song": "Darkness of the Unknown: Final Xemnas",
+    "Category": "bgm",
+    "Composers": "Yoko Shimomura",
+    "Converters": "Schwartz Gandhi",
+    "Audio": "https://youtu.be/MWKjyDZ-RVE",
+    "Tags": [
+      "Fights",
+      "Gloomy",
+      "Calm"
+    ],
+    "Duration": 113.684256,
+    "Verified": true,
+    "Date": "2026-12-25T08:17:45.608579",
+    "Binary": "binaries/Kingdom Hearts II/Darkness of the Unknown Final Xemnas.bin"
   }
 ]
