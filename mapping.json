@@ -48887,5 +48887,22 @@
     "Verified": true,
     "Date": "2026-12-29T02:49:24.736426",
     "Binary": "binaries/Pokémon Stadium 2/Team Rocket Battle (REV 1).bin"
+  },
+  {
+    "Game": "Soul Blazer",
+    "Song": "Seabed of St. Elles",
+    "Composers": "Yukihide Takekawa",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Exteriors",
+      "Calm"
+    ],
+    "Duration": 46.08,
+    "Verified": true,
+    "Date": "2026-12-29T03:01:00.454455",
+    "Audio": "https://youtu.be/iH8bda6a0l8",
+    "Binary": "binaries/Soul Blazer/Seabed of St Elles.bin"
   }
 ]
