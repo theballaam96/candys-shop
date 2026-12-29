@@ -48870,5 +48870,22 @@
     "Date": "2026-12-28T01:30:39.742773",
     "Audio": "https://youtu.be/YbEZV3nMGVM",
     "Binary": "binaries/Donkey Kong (1994)/Showdown at the Tower (Stage 9-8).bin"
+  },
+  {
+    "Game": "Pokémon Stadium 2",
+    "Song": "Team Rocket Battle",
+    "Composers": "Hajime Wakai",
+    "Converters": "LBFrank",
+    "Category": "bgm",
+    "Audio": "https://youtu.be/efU77g9mrek",
+    "Update Notes": "Revisions to percussion and other instrumentation make it sound more similar to the original",
+    "Tags": [
+      "Exteriors",
+      "Minigames"
+    ],
+    "Duration": 75.31256024999999,
+    "Verified": true,
+    "Date": "2026-12-29T02:49:24.736426",
+    "Binary": "binaries/Pokémon Stadium 2/Team Rocket Battle (REV 1).bin"
   }
 ]
