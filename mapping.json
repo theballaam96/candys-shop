@@ -48904,5 +48904,69 @@
     "Date": "2026-12-29T03:01:00.454455",
     "Audio": "https://youtu.be/iH8bda6a0l8",
     "Binary": "binaries/Soul Blazer/Seabed of St Elles.bin"
+  },
+  {
+    "Game": "Consoles and BIOS",
+    "Song": "Gameboy Advance Startup",
+    "Composers": "Nintendo",
+    "Converters": "DrewBoss",
+    "Category": "majoritems",
+    "Tags": [
+      "Spawning"
+    ],
+    "Duration": 2.7857115,
+    "Verified": true,
+    "Date": "2026-12-31T00:53:58.248669",
+    "Audio": "https://github.com/theballaam96/candys-shop/raw/main/previews/Consoles%20and%20BIOS/Gameboy%20Advance%20Startup.mp3",
+    "Binary": "binaries/Consoles and BIOS/Gameboy Advance Startup.bin"
+  },
+  {
+    "Game": "Mario Party DS",
+    "Song": "Boss Battle",
+    "Composers": "Hironobu Yahata, Shinya Ohtouge",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Fights",
+      "Interiors"
+    ],
+    "Duration": 58.29833333333333,
+    "Verified": true,
+    "Date": "2026-12-31T00:53:59.932483",
+    "Audio": "https://youtu.be/y0i-2qxiT8E",
+    "Binary": "binaries/Mario Party DS/Boss Battle.bin"
+  },
+  {
+    "Game": "Pokémon Ranger: Shadows of Almia",
+    "Song": "Empoleon Ride",
+    "Composers": "Takuto Kitsuta, Kinta Sato, Shinobu Amayake",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Interiors",
+      "Calm"
+    ],
+    "Duration": 114.59218750000001,
+    "Verified": true,
+    "Date": "2026-12-31T00:54:43.194805",
+    "Audio": "https://youtu.be/5uv9dx6m9wA",
+    "Binary": "binaries/Pokémon Ranger Shadows of Almia/Empoleon Ride.bin"
+  },
+  {
+    "Game": "Animal Crossing: Wild World",
+    "Song": "New Year's Party",
+    "Composers": "Kazumi Totaka, Asuka Hayazaki",
+    "Converters": "Kilvereis",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Happy",
+      "Winter"
+    ],
+    "Duration": 72.58749999999999,
+    "Verified": true,
+    "Date": "2026-12-31T00:56:02.703554",
+    "Audio": "https://youtu.be/dACtdTWRjkE",
+    "Binary": "binaries/Animal Crossing Wild World/New Years Party.bin"
   }
 ]
