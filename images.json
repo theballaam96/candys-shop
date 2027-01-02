@@ -427,6 +427,10 @@
       "icon":"https://i.imgur.com/P1cLk9Y.png",
       "short_name": "Fire Emblem 9"
    },
+   "Fire Emblem: The Binding Blade":{
+      "icon":"https://i.imgur.com/TPnuQHO.png",
+      "short_name": "Fire Emblem 6"
+   },
    "Fire Emblem: The Blazing Blade":{
       "icon":"https://i.imgur.com/JN6OrSX.png",
       "short_name": "Fire Emblem 7"
@@ -1086,6 +1090,10 @@
    "Pokémon Mystery Dungeon: Explorers of Sky":{
       "icon":"https://i.imgur.com/xOB3NJx.png",
       "short_name": "Pokémon Mystery Dungeon: Sky"
+   },
+   "Pokémon Mystery Dungeon: Rescue Team":{
+      "icon":"https://i.imgur.com/KMilYsh.png",
+      "short_name": "PMD: Rescue Team"
    },
    "Pokémon Puzzle League":{
       "icon":"https://i.imgur.com/IuYzeB6.png"
