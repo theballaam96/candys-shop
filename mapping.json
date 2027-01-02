@@ -49015,5 +49015,22 @@
     "Date": "2026-12-31T03:30:00.080173",
     "Audio": "https://youtu.be/PhpzAVptr5I",
     "Binary": "binaries/Ghost Trick Phantom Detective/The Imprisoned.bin"
+  },
+  {
+    "Game": "Soul Blazer",
+    "Song": "Lively Town",
+    "Composers": "Yukihide Takekawa",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Happy",
+      "Calm"
+    ],
+    "Duration": 56.912856,
+    "Verified": true,
+    "Date": "2027-01-02T12:13:37.540888",
+    "Audio": "https://youtu.be/BQUAmcyYgS4",
+    "Binary": "binaries/Soul Blazer/Lively Town.bin"
   }
 ]
