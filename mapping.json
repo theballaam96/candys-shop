@@ -49048,5 +49048,21 @@
     "Date": "2027-01-02T15:20:29.031972",
     "Audio": "https://youtu.be/nphd6GBQ0PU",
     "Binary": "binaries/Pokémon Mystery Dungeon Rescue Team/Sky Tower.bin"
+  },
+  {
+    "Game": "Fire Emblem: The Binding Blade",
+    "Song": "Join Us!",
+    "Composers": "Yuka Tsujiyoko",
+    "Converters": "doicm",
+    "Category": "bgm",
+    "Tags": [
+      "Lobbies and Shops",
+      "Happy"
+    ],
+    "Duration": 26.632603999999997,
+    "Verified": true,
+    "Date": "2027-01-02T15:24:41.931377",
+    "Audio": "https://youtu.be/Bx6zt3js8Qg",
+    "Binary": "binaries/Fire Emblem The Binding Blade/Join Us.bin"
   }
 ]
