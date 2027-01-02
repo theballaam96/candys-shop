@@ -49032,5 +49032,21 @@
     "Date": "2027-01-02T12:13:37.540888",
     "Audio": "https://youtu.be/BQUAmcyYgS4",
     "Binary": "binaries/Soul Blazer/Lively Town.bin"
+  },
+  {
+    "Game": "Pokémon Mystery Dungeon: Rescue Team",
+    "Song": "Sky Tower",
+    "Composers": "Arata Iiyoshi, Keisuke Ito",
+    "Converters": "DrewBoss",
+    "Category": "bgm",
+    "Tags": [
+      "Exteriors",
+      "Happy"
+    ],
+    "Duration": 222.8185877458333,
+    "Verified": true,
+    "Date": "2027-01-02T15:20:29.031972",
+    "Audio": "https://youtu.be/nphd6GBQ0PU",
+    "Binary": "binaries/Pokémon Mystery Dungeon Rescue Team/Sky Tower.bin"
   }
 ]
